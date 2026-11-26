@@ -27,7 +27,7 @@ Object.assign(PK_I18N.ur, {
   nc_ro_live: 'Poore Pakistan mein: apni property free list karein aur hamari marketing services use karein.',
   nc_now: 'پورے پاکستان میں سائن اپ اور آرڈر کھلے ہیں۔',
   nc_cta_services: 'مارکیٹنگ سروسز دیکھیں', nc_cta_list: 'AgenticCore Estate پر مفت لسٹ کریں', nc_cta_tg: 'واٹس ایپ پر آرڈر کریں',
-  nc_serving: 'پاکستان بھر میں خدمات',
+  nc_serving: 'پورے پاکستان میں خدمات',
   city_launch_order: 'آپ ابھی {city} کے لیے آرڈر دے سکتے ہیں۔',
   city_other_hint: 'شہر منتخب کریں یا خود لکھیں'
 });
