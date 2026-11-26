@@ -39,5 +39,5 @@ const PK_CONFIG = {
 
   // Sister site.
   estateUrl: 'https://agenticcore.estate',
-  logoUrl: 'https://agenticcore.estate/images/agenticcore-icon.png'
+  logoUrl: 'https://agenticcorepk.com/images/agenticcore-icon.png'
 };
